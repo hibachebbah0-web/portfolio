@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" ></script>
+</head>
+<body>
+        <header>
+        <nav class="items">
+            <a href="index.html">Accueil</a>
+            <a href="competences.html">Compétences</a>
+            <a href="realisations.html">Realisations</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+        <main>
+            <form  onsubmit="return verif()">
+                <fieldset>
+                    <legend>Contact</legend>
+                <p>
+                    <label for="nom">Nom :</label>
+                    <input type="text" name="nom" id="nom" />
+                </p>
+                <p>
+                    <label for="prenom">Prenom :</label>
+                    <input type="text" name="prenom" id="prenom" />
+                </p>
+                <p>
+                    <label for="email">Email :</label>
+                    <input type="email" name="email" id="email" />
+                </p>
+                <p>
+                    <label for="objet">Objet :</label>
+                    <select name="objet" id="objet">
+                        <option value="">Choisir un objet</option>
+                        <option value="question">Question générale</option>
+                        <option value="projet">Proposition de projet</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="message">Message :</label>
+                    <textarea name="message" id="message"></textarea>
+                </p>
+                <p class="bouton"><input type="submit" value="Envoyer" class="cont" /></p>
+                </fieldset>
+            </form>
+        </main>
+    <footer>
+        <p>&copy; 2026 HIBA CHEBBAH</p>
+        <ul>
+            <li>
+                <a href="mailto:hibachebbah0@gmail.com">Email : hibachebbah0@gmail.com</a>
+
+            </li>
+            <li>
+                <a href="mailto:chebbahhiba3@gmail.com">chebbahhiba3@gmail.com</a>
+            </li>
+            <li>
+                <a href="https://wa.me/21656692692" target="_blank" rel="noopener noreferrer">WhatsApp : +216 56 692 692</a>
+            </li>
+        </ul>
+    </footer>
+</body>
+</html>
