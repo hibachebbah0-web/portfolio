@@ -177,4 +177,14 @@ input[type="submit"]:hover {
 .bouton:hover{
   background:#2c5a8a;
 }
+.erreur {
+    display: block;
+    color: #c0392b;
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
 
+.confirmation {
+    color: #1e7e34;
+    font-weight: 600;
+}
