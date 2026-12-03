@@ -1,36 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contact - Hiba Chebbah</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" ></script>
+    <script src="js/script.js"></script>
 </head>
 <body>
-        <header>
+    <header>
         <nav class="items">
             <a href="index.html">Accueil</a>
             <a href="competences.html">Compétences</a>
-            <a href="realisations.html">Realisations</a>
+            <a href="realisations.html">Réalisations</a>
             <a href="contact.html">Contact</a>
         </nav>
     </header>
-        <main>
-            <form  onsubmit="return verif()">
-                <fieldset>
-                    <legend>Contact</legend>
+
+    <main>
+        <form id="form-contact" action="" onsubmit="return verif()" >
+            <fieldset>
+                <legend>Contact</legend>
                 <p>
                     <label for="nom">Nom :</label>
-                    <input type="text" name="nom" id="nom" />
+                    <input type="text" name="nom" id="nom">
+                    <span class="erreur" id="erreur-nom"></span>
                 </p>
                 <p>
-                    <label for="prenom">Prenom :</label>
-                    <input type="text" name="prenom" id="prenom" />
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" name="prenom" id="prenom">
+                    <span class="erreur" id="erreur-prenom"></span>
                 </p>
                 <p>
                     <label for="email">Email :</label>
-                    <input type="email" name="email" id="email" />
+                    <input type="email" name="email" id="email">
+                    <span class="erreur" id="erreur-email"></span>
                 </p>
                 <p>
                     <label for="objet">Objet :</label>
@@ -40,21 +44,26 @@
                         <option value="projet">Proposition de projet</option>
                         <option value="autre">Autre</option>
                     </select>
+                    <span class="erreur" id="erreur-objet"></span>
                 </p>
                 <p>
                     <label for="message">Message :</label>
                     <textarea name="message" id="message"></textarea>
+                    <span class="erreur" id="erreur-message"></span>
                 </p>
-                <p class="bouton"><input type="submit" value="Envoyer" class="cont" /></p>
-                </fieldset>
-            </form>
-        </main>
+
+                <p id="confirmation" class="confirmation"></p>
+
+                <input type="submit" value="Envoyer" class="cont">
+            </fieldset>
+        </form>
+    </main>
+
     <footer>
         <p>&copy; 2026 HIBA CHEBBAH</p>
         <ul>
             <li>
                 <a href="mailto:hibachebbah0@gmail.com">Email : hibachebbah0@gmail.com</a>
-
             </li>
             <li>
                 <a href="mailto:chebbahhiba3@gmail.com">chebbahhiba3@gmail.com</a>
